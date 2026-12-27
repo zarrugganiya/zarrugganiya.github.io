@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zarrugganiya.github.io/sitemap.xml
